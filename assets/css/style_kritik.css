@@ -1,0 +1,48 @@
+/* === HALAMAN KRITIK === */
+
+.kritik-header {
+    padding-top: 120px;
+    text-align: center;
+}
+
+.kritik-header p {
+    color: var(--text-muted);
+}
+
+.kritik-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.kritik-card {
+    width: 100%;
+    max-width: 500px;
+    background: var(--bg-light);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.kritik-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 10px 25px rgba(182, 137, 91, 0.2);
+}
+
+/* Form */
+.kritik-card select,
+.kritik-card textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: var(--bg);
+    border: 1px solid #444;
+    color: var(--text);
+}
+
+.kritik-card input:focus,
+.kritik-card select:focus,
+.kritik-card textarea:focus {
+    border-color: var(--primary);
+}

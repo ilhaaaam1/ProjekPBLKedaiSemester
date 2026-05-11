@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Menu | Kedai Serasa</title>
+    <link rel="stylesheet" href="../../assets/css/style_menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="../../assets/img/LogoKedai.jpeg">
+        </a>
+        
+        <div class="nav-menu-wrapper">
+            <ul class="nav-links desktop-only">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="berita.html">Berita</a></li>
+                 <li><a href="kritik.html">Kritik</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="menu-icon" id="hamburger-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="user-sidebar" id="user-sidebar">
+        <div class="user-sidebar-header">
+            
+            <div id="sidebar-login-section">
+                <a href="#" class="btn-login-sidebar">Login ke Akun</a>
+            </div>
+            
+            <div id="sidebar-profile-section" style="display: none;">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <div style="width: 45px; height: 45px; background-color: var(--primary); color: #000; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 1.5rem;">
+                        👤
+                    </div>
+                    <h3 style="margin: 0;">Halo, <span id="sidebar-username">User</span>!</h3>
+                </div>
+            </div>
+            
+            <span class="close-sidebar-btn" id="close-user-sidebar">&times;</span>
+        </div>
+        
+        <ul class="user-sidebar-menu">
+            <li class="mobile-only"><a href="index.html">Home</a></li>
+            <li class="mobile-only"><a href="menu.html">Menu</a></li>
+            <li class="mobile-only"><a href="berita.html">Berita</a></li>
+            <li class="mobile-only"><a href="kritik.html">Kritik</a></li>
+            
+            <li id="menu-admin" style="display: none;"><a href="#">Dashboard Admin</a></li>
+        </ul>
+        
+        <a href="#" class="logout-btn-sidebar" id="logout-btn-sidebar" style="display: none;">Logout</a>
+    </div>
+
+    <!-- CATEGORY NAV -->
+    <div class="category-nav">
+        <a href="#coffee">Coffee</a>
+        <a href="#milkbase">Milk Base</a>
+        <a href="#eskopisusu">Es Kopi Susu</a>
+        <a href="#iceblend">Ice Blend</a>
+        <a href="#teaseries">Tea Series</a>
+        <a href="#snack">Snack</a>
+        <a href="#spaghetti">Spaghetti</a>
+        <a href="#youandmie">You And Mie</a>
+        <a href="#steakayam">Steak Ayam</a>
+        <a href="#eats">Eats</a>
+        <a href="#cireng">Cireng Kuah</a>
+    </div>
+
+
+    <!-- COFFEE -->
+    <section class="menu-section" id="coffee">
+
+        <div class="section-divider">
+            <h2>COFFEE</h2>
+        </div>
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <img src="espresso.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p class="price">Rp 18.000</p>
+            </div>
+
+            <div class="menu-card">
+                <img src="americano.jpg" alt="Americano">
+                <h3>Americano</h3>
+                <p class="price">Rp 20.000</p>
+            </div>
+
+            <div class="menu-card">
+                <img src="latte.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <p class="price">Rp 25.000</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MILK BASE -->
+    <div class="section-divider" id="milkbase">
+        <h2> MILK BASE </h2>
+    </div>
+
+    <!-- ESKOPI SUSU -->
+    <div class="section-divider" id="eskopisusu">
+        <h2> ES KOPI SUSU </h2>
+    </div>
+
+    <!-- ICE BLEND -->
+    <div class="section-divider" id="iceblend">
+        <h2> ICE BLEND </h2>
+    </div>
+
+    <!-- TEA SERIES -->
+    <div class="section-divider" id="teaseries">
+        <h2> TEA SERIES </h2>
+    </div>
+
+    <!-- SNACK -->
+    <div class="section-divider" id="snack">
+        <h2> SNACK </h2>
+    </div>
+
+    <!-- SPAGHETTI -->
+    <div class="section-divider" id="spaghetti">
+        <h2> SPAGHETTI </h2>
+    </div>
+
+    <!-- YOU AND MIE -->
+    <div class="section-divider" id="youandmie">
+        <h2> YOU AND MIE </h2>
+    </div>
+
+    <!-- STEAK -->
+    <div class="section-divider" id="steakayam">
+        <h2> STEAK AYAM </h2>
+    </div>
+
+    <!-- EATS -->
+    <div class="section-divider" id="eats">
+        <h2> EATS </h2>
+
+    <!-- CIRENG KUAH -->
+    <div class="section-divider" id="cireng">
+        <h2> CIRENG KUAH </h2>
+    </div>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Login <span>Kedai</span></h2>
+            <form method="POST" action="../../auth/proses_login.php">
+                <div class="input-group">
+                    <label for="username">Username / Email</label>
+                    <input type="text" id="username" placeholder="Masukkan username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Masukkan password" required>
+                </div>
+
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember Me</label>
+                </div>
+                
+                <button type="submit" class="btn btn-submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- POP UP LOGIN -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <h2>Login <span>Kedai</span></h2>
+
+            <form method="POST" action="../../auth/proses_login.php">
+                <div class="input-group">
+                    <label>Username / Email</label>
+                    <input type="text" name="username" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Kedai Serasa.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   <script src="../../assets/script/script.js"></script>
+
+</body>
+</html>

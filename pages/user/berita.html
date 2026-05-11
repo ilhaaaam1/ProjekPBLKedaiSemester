@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita & Promo | Kedai Serasa</title>
+    <link rel="stylesheet" href="../../assets/css/style_berita.css">
+</head>
+<body>
+
+   <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="../../assets/img/LogoKedai.jpeg">
+        </a>
+        
+        <div class="nav-menu-wrapper">
+            <ul class="nav-links desktop-only">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="berita.html">Berita</a></li>
+                <li><a href="kritik.html">Kritik</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="menu-icon" id="hamburger-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="user-sidebar" id="user-sidebar">
+        <div class="user-sidebar-header">
+            
+            <div id="sidebar-login-section">
+                <a href="#" class="btn-login-sidebar">Login ke Akun</a>
+            </div>
+            
+            <div id="sidebar-profile-section" style="display: none;">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <div style="width: 45px; height: 45px; background-color: var(--primary); color: #000; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 1.5rem;">
+                        👤
+                    </div>
+                    <h3 style="margin: 0;">Halo, <span id="sidebar-username">User</span>!</h3>
+                </div>
+            </div>
+            
+            <span class="close-sidebar-btn" id="close-user-sidebar">&times;</span>
+        </div>
+        
+        <ul class="user-sidebar-menu">
+            <li class="mobile-only"><a href="index.html">Home</a></li>
+            <li class="mobile-only"><a href="menu.html">Menu</a></li>
+            <li class="mobile-only"><a href="berita.html">Berita</a></li>
+            <li class="mobile-only"><a href="kritik.html">Kritik</a></li>
+            
+            <li id="menu-admin" style="display: none;"><a href="#">Dashboard Admin</a></li>
+        </ul>
+        
+        <a href="#" class="logout-btn-sidebar" id="logout-btn-sidebar" style="display: none;">Logout</a>
+    </div>
+    
+    <section class="news-header">
+        <h2>Berita & <span>Promo</span></h2>
+        <p>Ikuti event terbaru dan dapatkan promo menarik dari Kedai Serasa.</p>
+    </section>
+
+    <section class="news-list">
+        <div class="news-container">
+            
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Promo Kemerdekaan">
+                <div class="news-content">
+                    <span class="news-date">Promo Spesial</span>
+                    <h3>Diskon Akhir Bulan 15%</h3>
+                    <p>Nikmati diskon 15% untuk semua varian Es Kopi Susu khusus di akhir bulan ini. Jangan sampai terlewat!</p>
+                    <a href="#" class="btn-read">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" alt="Live Music">
+                <div class="news-content">
+                    <span class="news-date">Event Mingguan</span>
+                    <h3>Live Music Akustik</h3>
+                    <p>Temani malam minggumu dengan alunan live music akustik di Kedai Serasa mulai pukul 19.00 WIB setiap hari Sabtu.</p>
+                    <a href="#" class="btn-read">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+             <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=600&q=80" alt="Menu Baru">
+                <div class="news-content">
+                    <span class="news-date">Info Kedai</span>
+                    <h3>Peluncuran Menu Baru!</h3>
+                    <p>Kami baru saja merilis varian rasa baru untuk seri "You and Mie". Penasaran? Yuk mampir dan cobain langsung rasanya.</p>
+                    <a href="#" class="btn-read">Baca Selengkapnya</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- POP UP LOGIN -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <h2>Login <span>Kedai</span></h2>
+
+            <form method="POST" action="../../auth/proses_login.php">
+                <div class="input-group">
+                    <label>Username / Email</label>
+                    <input type="text" name="username" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Kedai Serasa.</p>
+    </footer>
+
+     <!-- Script -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../../assets/script/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kritik & Saran | Kedai Serasa</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../../assets/css/style_index.css">
+    <link rel="stylesheet" href="../../assets/css/style_kritik.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="index.html" class="logo">
+        <img src="../../assets/img/LogoKedai.jpeg">
+    </a>
+    
+    <div class="nav-menu-wrapper">
+        <ul class="nav-links desktop-only">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="berita.html">Berita</a></li>
+            <li><a href="kritik.html">Kritik</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <div class="menu-icon" id="hamburger-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- SIDEBAR -->
+<div class="user-sidebar" id="user-sidebar">
+    <div class="user-sidebar-header">
+        
+        <div id="sidebar-login-section">
+            <a href="#" class="btn-login-sidebar">Login ke Akun</a>
+        </div>
+        
+        <div id="sidebar-profile-section" style="display: none;">
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <div style="width: 45px; height: 45px; background-color: var(--primary); color: #000; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 1.5rem;">
+                    👤
+                </div>
+                <h3 style="margin: 0;">Halo, <span id="sidebar-username">User</span>!</h3>
+            </div>
+        </div>
+        
+        <span class="close-sidebar-btn" id="close-user-sidebar">&times;</span>
+    </div>
+    
+    <ul class="user-sidebar-menu">
+        <li class="mobile-only"><a href="index.html">Home</a></li>
+        <li class="mobile-only"><a href="menu.html">Menu</a></li>
+        <li class="mobile-only"><a href="berita.html">Berita</a></li>
+        <li class="mobile-only"><a href="kritik.html">Kritik</a></li>
+
+        <li id="menu-admin" style="display: none;"><a href="#">Dashboard Admin</a></li>
+    </ul>
+    
+    <a href="#" class="logout-btn-sidebar" id="logout-btn-sidebar" style="display: none;">Logout</a>
+</div>
+
+<!-- HEADER -->
+<section class="kritik-header">
+    <h2>Kritik & <span>Saran</span></h2>
+    <p>Bantu kami menjadi lebih baik dengan masukan kamu 🙌</p>
+</section>
+
+<!-- FORM -->
+<section class="kritik-container">
+    
+    <div class="kritik-card">
+
+        <form id="kritikForm" novalidate>
+
+            <div class="input-group">
+                <label>Nama</label>
+                <input type="text" name="nama" placeholder="Masukkan nama kamu" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Masukkan email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Kategori</label>
+                <select name="kategori">
+                    <option value="pelayanan">Pelayanan</option>
+                    <option value="menu">Menu</option>
+                    <option value="tempat">Tempat</option>
+                    <option value="lainnya">Lainnya</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Pesan</label>
+                <textarea name="pesan" rows="4" placeholder="Tulis kritik & saran kamu..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Kirim</button>
+
+        </form>
+    </div>
+</section>
+
+    <!-- POP UP LOGIN -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <h2>Login <span>Kedai</span></h2>
+
+            <form method="POST" action="../../auth/proses_login.php">
+                <div class="input-group">
+                    <label>Username / Email</label>
+                    <input type="text" name="username" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2024 Kedai Serasa.</p>
+</footer>
+
+<!-- SCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../../assets/script/script.js"></script>
+<script src="../../assets/script/kritik.js"></script>
+
+</body>
+</html>
